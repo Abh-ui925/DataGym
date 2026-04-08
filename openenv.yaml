@@ -1,0 +1,13 @@
+name: data-gym-env
+description: AI environment for data cleaning and preprocessing optimization
+
+entry_point: env.environment:DataPipelineEnv
+
+actions:
+  type: Action
+
+observations:
+  type: Observation
+
+rewards:
+  type: Reward

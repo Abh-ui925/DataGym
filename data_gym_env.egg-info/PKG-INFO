@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: data-gym-env
+Version: 0.1.0
+Summary: OpenEnv environment for data cleaning optimization
+Author: Team
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: pydantic
+Requires-Dist: openenv-core
